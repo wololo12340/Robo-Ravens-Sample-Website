@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Robo Ravens</title>
+  <meta name="description" content="Robo Ravens — design, build, and compete." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Robo Ravens</a>
+      <nav class="site-nav" role="navigation" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#robots">Robot</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Design. Build. Compete.</h1>
+          <p class="lead">Robo Ravens — a student-run team crafting competition-grade robots and real-world solutions.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#robots">Our Robots</a>
+            <a class="btn ghost" href="#contact">Join the Team</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/trash.png" alt="Trash" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about container">
+      <div class="about-grid">
+        <div class="about-card">
+          <h2>Who we are</h2>
+          <p>We are a collaborative team of students passionate about mechanical design, electronics, and software. We compete, learn, and mentor — welcoming newcomers and experienced builders alike.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <strong>1</strong>
+            <span>National Qualification</span>
+          </div>
+          <div class="stat">
+            <strong>40+</strong>
+            <span>Team members</span>
+          </div>
+          <div class="stat">
+            <strong>0</strong>
+            <span>Robots built</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="robots" class="section robots container">
+      <div class="section-header">
+        <h2>Robots</h2>
+        <p class="muted">Featured competition and project robots — click to learn more.</p>
+      </div>
+      <div id="robots-list" class="robots-grid"></div>
+    </section>
+
+    <section id="team" class="section team container">
+      <div class="section-header">
+        <h2>Team</h2>
+        <p class="muted">Leadership and core contributors.</p>
+      </div>
+      <div class="grid team-grid">
+        <div class="team-card">
+          <img src="assets/images/trump.png" alt="Donald Trump" />
+          <div class="team-info">
+            <h3>Donald Trump</h3>
+            <p class="muted">President</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <img src="assets/images/LEbron.png" alt="LeBron James" />
+          <div class="team-info">
+            <h3>LeBron James</h3>
+            <p class="muted">Mechanical Lead</p>
+          </div>
+        </div>
+                <div class="team-card">
+          <img src="assets/images/Tung.png" alt="Jeffrey Edward Epstein" />
+          <div class="team-info">
+            <h3>Tung tung tung sahur</h3>
+            <p class="muted">Strategy Lead</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <img src="assets/images/Jeffrey.png" alt="Jeffrey Edward Epstein" />
+          <div class="team-info">
+            <h3>Jeffrey Edward Epstein</h3>
+            <p class="muted">Controls Lead</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <img src="assets/images/Chen.png" alt="Steven Chen" />
+          <div class="team-info">
+            <h3>Steven Chen</h3>
+            <p class="muted">Business/Outreach Lead</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="section container">
+      <div class="section-header">
+        <h2>Upcoming Events</h2>
+      </div>
+      <ul class="events-list simple-list">
+        <li><strong>Regional Competition</strong> — 2025-12-07</li>
+        <li><strong>Demo Day</strong> — 2025-12-12</li>
+      </ul>
+    </section>
+
+    <section id="gallery" class="section gallery container">
+      <div class="section-header">
+        <h2>Gallery</h2>
+        <p class="muted">Moments from practice, Meetings, and competitions.</p>
+      </div>
+      <div class="grid gallery-grid" id="gallery-grid">
+        <img class="thumb" src="assets/images/fiight.png" alt="Gallery 1" data-full="assets/images/fiight.png" />
+        <img class="thumb" src="assets/images/arguement.png" alt="Gallery 2" data-full="assets/images/arguement.png" />
+        <img class="thumb" src="assets/images/ufc.png" alt="Gallery 3" data-full="assets/images/ufc.png" />
+      </div>
+    </section>
+
+    <section id="contact" class="section contact container">
+      <div class="contact-grid">
+        <div>
+          <h2>Get in touch</h2>
+          <p class="muted">Questions, sponsorships, or to join — reach out and we'll respond.</p>
+          <ul class="contacts">
+            <li>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></li>
+            <li>Location: Hometown, State</li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+          <label>
+            <span class="label-text">Name</span>
+            <input type="text" name="name" id="c-name" required />
+          </label>
+          <label>
+            <span class="label-text">Email</span>
+            <input type="email" name="email" id="c-email" required />
+          </label>
+          <label>
+            <span class="label-text">Message</span>
+            <textarea name="message" id="c-message" rows="5" required></textarea>
+          </label>
+          <label>
+            <span class="label-text">Donations (required)</span>
+            <textarea name="message" id="c-message" rows="1" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#">Robo Ravens</a>
+        <p class="muted small">© <span id="year"></span> Robo Ravens</p>
+      </div>
+      <div class="footer-links muted">
+        <a href="#about">About</a>
+        <a href="#robots">Robots</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+    <img id="modal-img" src="" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
